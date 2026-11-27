@@ -97,8 +97,6 @@ change it acoording to Model
 ### Step 1 — Build the dataset
 
 ```bash
-cd /home/jayant/lora/dataset
-
 python3 lora_utils.py \
     --parent_dir path/to/datset \
     --system_prompt_path path/to/system_prompt.txt \

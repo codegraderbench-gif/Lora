@@ -36,7 +36,7 @@ lora/
 
 ### 1. Dataset Preparation
 
-`dataset/lora_utils.py` reads from the assignment dataset (see `/home/jayant/Dataset`) and constructs JSONL training files.
+`dataset/lora_utils.py` reads from the assignment dataset and constructs JSONL training files.
 
 For each student submission it builds a prompt containing:
 - The problem statement (`ps.txt` or `modified_ps.txt`)
